@@ -1,2 +1,5 @@
-# Welcome to to my Raspberry PI Projects WIKI
+# Welcome!
+Welcome to my Raspberry PI Projects wiki. 
+
+
 
